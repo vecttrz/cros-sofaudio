@@ -68,6 +68,12 @@ was not pursued because of its EV certificate and paid validation costs. Windows
 run in Test Mode with Secure Boot disabled. The ZIP contains only the public `.cer`
 certificate; the private key is never published.
 
+Optional final step: after audio is confirmed working, the **Test Mode** watermark can
+be hidden with [Universal Watermark Disabler](https://winaero.com/download-universal-watermark-disabler/)
+(direct download: https://winaero.com/downloads/uwd.zip). It is an unsupported
+third-party utility, not bundled here; it only hides the watermark and does not change
+`testsigning`, Secure Boot, the driver signature, or WHQL status. Use it at your own risk.
+
 ---
 
 ## v1.3.6 — PDM1 configuration (failed live validation; not published)

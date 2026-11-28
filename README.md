@@ -117,6 +117,10 @@ These drivers are signed with a self-issued test certificate. They are **not WHQ
 
 To return to a normal Windows boot, run `bcdedit /set testsigning off` as administrator, re-enable Secure Boot if desired, and reboot. Run `Uninstall.cmd` first if the drivers are no longer needed.
 
+### Optional final step: hide the Test Mode watermark
+
+After confirming that audio works, the desktop **Test Mode** watermark can be hidden with [Universal Watermark Disabler](https://winaero.com/download-universal-watermark-disabler/) (direct download: https://winaero.com/downloads/uwd.zip). This is a free third-party utility by PainteR, distributed by Winaero; it is not included in this package and is not endorsed or supported by this project. It only hides the watermark: it does not change `testsigning`, Secure Boot, the driver signature, or WHQL status. Create a restore point, run it as administrator, and follow its instructions. A Windows feature update may restore the watermark. Use it at your own risk.
+
 ---
 
 ## Building from source

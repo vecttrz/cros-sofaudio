@@ -1,2 +1,2 @@
 # SHA-256 checksums
-70c4f3f4e5a0979f37bfe7e5381804a7c0026e92485cf3099937317baa0ea2c7  cros-sofaudio-v1.3.7.zip
+6f2d00e3d876c5fe432b3156d6984f71341095d7f5e08bd1de74bab6ffe32ba3  cros-sofaudio-v1.3.7.zip

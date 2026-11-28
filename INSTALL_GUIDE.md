@@ -50,6 +50,7 @@ To restore a normal Windows boot, run `bcdedit /set testsigning off` as administ
 3. If asked to enable Test Mode, answer **Y** and **reboot** when requested.
 4. After the reboot, run **`Install.cmd` a second time**.
 5. **Reboot once more.** The *Speakers* and *Headphones* endpoints should now be available.
+6. **Optional final step:** if audio works and the only remaining nuisance is the desktop **Test Mode** watermark, you can hide it with [Universal Watermark Disabler](https://winaero.com/download-universal-watermark-disabler/) (direct download: https://winaero.com/downloads/uwd.zip). This is a free third-party utility by PainteR, distributed by Winaero; it is not bundled with these drivers and is not supported by this project. It only hides the watermark; it does not change `testsigning`, Secure Boot, the driver signature, or WHQL status. Create a restore point, run the tool as administrator, and follow its instructions. A Windows feature update may restore the watermark. Use it at your own risk.
 
 The installer validates signatures, trusts the certificate, configures the driver policies, installs the four drivers with `pnputil`, and registers the `csaudioswitcher` service.
 

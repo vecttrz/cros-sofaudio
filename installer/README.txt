@@ -50,6 +50,16 @@ INSTALLATION
   3. If asked about Test Mode, answer Y. Reboot when requested.
   4. After the reboot, run Install.cmd a second time.
   5. Reboot once more. "Speakers" and "Headphones" should appear.
+  6. Optional: if audio works and you only want to hide the "Test Mode"
+     watermark, use Universal Watermark Disabler:
+     https://winaero.com/download-universal-watermark-disabler/
+     Direct download: https://winaero.com/downloads/uwd.zip
+     It is a free third-party tool by PainteR, distributed by Winaero. It is
+     not included in this package and is not supported by this project. It
+     only hides the watermark; it does not change testsigning, Secure Boot,
+     the driver signature, or WHQL status. Create a restore point, run it as
+     administrator, and use it at your own risk. A Windows feature update
+     may restore the watermark.
 
 The installer verifies every signature before trusting the certificate, disables
 the Microsoft vulnerable-driver blocklist (saving the previous value), installs
